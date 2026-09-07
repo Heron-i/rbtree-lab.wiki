@@ -6,15 +6,6 @@ Something I learned from CS-214 was to identify the minimum viable product, whic
 ### Overall Goal (MVP-Hw1)
 Working red-black tree with full functionality on insertion, deletion, tree/node creation and deletion, and lastly verifiable tests on use-cases and randomized operations (fuzzer).
 
-### Week 2 (M2 + M3)
-As stated per the assignment, week two 
+### Choosing Tech
+Project will be written in C and referencing the CS-370_HW1 documents.
 
-
-
-- rb_delete (with the full deletion-fixup cases; including the possible edge case), table-driven tests must be written as well under test_rbtree.c to cover:
-       1. A red leaf
-       2. A black leaf with a red sibling
-       3. A node with two children
-       4. And a deletion of the root
-
-Testing bar (included in design): The fuzzer (tests/fuzz.c) performs >= 10^5 random insert/find/delete operations against a reference model (a sorted array or a simple linked list is fine), calling rb_validate at least every 100 operations, under both 'asan' and 'memcheck' checks. 
