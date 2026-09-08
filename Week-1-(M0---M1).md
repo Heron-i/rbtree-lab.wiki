@@ -4,7 +4,7 @@ As stated per the assignment, week one focuses on finishing milestones 0 and 1. 
 
     rb_create
 
-    rb_insert (with rebalancing)
+    rb_insert (without rebalancing)
 
     rb_find
 
