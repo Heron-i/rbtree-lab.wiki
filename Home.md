@@ -8,12 +8,10 @@ Welcome to the Red-Black Tree lab Wiki page, this serves as as the central keyst
 <br>   Review spec documents (Original + Companion)
 <br>↓
 <br>**2. Plan**
-<br> Record evening plan in Wiki  
-<br> Break out specific issues to complete
+<br> Record evening plan in Wiki and breakout specific issues
 <br>↓
 <br>**3. Document**
-<br> Write additional implementation/planning information in Wiki  
-<br> Update issues
+<br> Write additional implementation/planning information in Wiki
 <br>↓
 <br>**4. Validate Approach**
 <br>Take approach to Claude for planning
